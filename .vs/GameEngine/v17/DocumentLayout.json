@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEPipeline.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:GEPipeline.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEPipeline.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:GEPipeline.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\firstApp.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:firstApp.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEDevice.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:GEDevice.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEDevice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:GEDevice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEWindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:GEWindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEWindow.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:GEWindow.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\firstApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:firstApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4A981673-875A-4009-9CB4-41D58D8CCCB3}|GameEngine.vcxproj|solutionrelative:Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GEDevice.cpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEDevice.cpp",
+              "RelativeDocumentMoniker": "GEDevice.cpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEDevice.cpp",
+              "RelativeToolTip": "GEDevice.cpp",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAAMYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-03T08:29:41.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GEDevice.hpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEDevice.hpp",
+              "RelativeDocumentMoniker": "GEDevice.hpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEDevice.hpp",
+              "RelativeToolTip": "GEDevice.hpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-03T08:24:10.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GEPipeline.cpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEPipeline.cpp",
+              "RelativeDocumentMoniker": "GEPipeline.cpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEPipeline.cpp",
+              "RelativeToolTip": "GEPipeline.cpp",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-02T13:59:16.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GEPipeline.hpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEPipeline.hpp",
+              "RelativeDocumentMoniker": "GEPipeline.hpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEPipeline.hpp",
+              "RelativeToolTip": "GEPipeline.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-02T13:57:00.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "firstApp.cpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\firstApp.cpp",
+              "RelativeDocumentMoniker": "firstApp.cpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\firstApp.cpp",
+              "RelativeToolTip": "firstApp.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-02T12:50:21.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "firstApp.hpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\firstApp.hpp",
+              "RelativeDocumentMoniker": "firstApp.hpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\firstApp.hpp",
+              "RelativeToolTip": "firstApp.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-02T12:40:54.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GEWindow.cpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEWindow.cpp",
+              "RelativeDocumentMoniker": "GEWindow.cpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEWindow.cpp",
+              "RelativeToolTip": "GEWindow.cpp",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-02T12:38:06.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GEWindow.hpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEWindow.hpp",
+              "RelativeDocumentMoniker": "GEWindow.hpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\GEWindow.hpp",
+              "RelativeToolTip": "GEWindow.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-02T12:34:42.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\Main.cpp",
+              "RelativeDocumentMoniker": "Main.cpp",
+              "ToolTip": "C:\\Users\\aushv\\OneDrive\\Documents\\CS PROJECTS\\C\u002B\u002B\\GameEngine\\Main.cpp",
+              "RelativeToolTip": "Main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-02T12:16:40.412Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
